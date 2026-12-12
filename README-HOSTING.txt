@@ -14,4 +14,4 @@ The address must start with https:// for install and offline saving to work.
 Students open the link, then use Add to Home Screen (iPhone: Safari Share menu).
 When you change any file, edit VER in sw.js (for example asl-v2) so phones refresh their saved copy.
 
-Credits and licenses are in the app (bottom of the page). Keep them when you share.
+Credits and licenses are in the app, under About, credits and privacy. Keep them when you share.
